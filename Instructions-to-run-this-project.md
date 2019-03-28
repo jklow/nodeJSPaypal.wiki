@@ -5,7 +5,7 @@ Instructions:
 
 2)Add the below lines to .env file
 
-PAYPAL_CLIENT_ID=<your paypal client id>
+PAYPAL_CLIENT_ID=**_<your paypal client id>_**
 
 PAYPAL_CLIENT_SECRET=&ltyour paypal client secret id&gt
 
