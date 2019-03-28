@@ -6,6 +6,7 @@ Instructions:
 2)Add the below lines to .env file
 
 PAYPAL_CLIENT_ID=&ltyour paypal client id&gt
+
 PAYPAL_CLIENT_SECRET=&ltyour paypal client secret id&gt
 
 3) run "npm install"
