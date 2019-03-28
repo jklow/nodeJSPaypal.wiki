@@ -7,7 +7,7 @@ Instructions:
 
 PAYPAL_CLIENT_ID=**_<your paypal client id>_**
 
-PAYPAL_CLIENT_SECRET=&ltyour paypal client secret id&gt
+PAYPAL_CLIENT_SECRET=<your paypal client secret id>
 
 3) run "npm install"
 
